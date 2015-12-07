@@ -1,6 +1,7 @@
-breeze-kendo defines `kendo.data.breeze.Source`, an object which inherits from `kendo.data.DataSource` and can be used seamlessly with any widgets that support the [DataSource API](http://docs.telerik.com/kendo-ui/api/framework/datasource).  
+Use `kendo.data.breeze.Source`, an object which inherits from `kendo.data.DataSource` and can be used seamlessly with any widgets that support the [DataSource API](http://docs.telerik.com/kendo-ui/api/framework/datasource).  
 The Breeze-specific options are `manager` and `query`.  
-Example:
+
+## Example
 
 ```js
 var manager = new breeze.EntityManager(...);
